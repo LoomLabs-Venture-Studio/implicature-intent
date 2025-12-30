@@ -149,7 +149,7 @@ MIT
 ---
 
 
-Built by [Loom Labs](https://loomlabs.com)
+Built by [Loom Labs](https://loomlabs.io)
 
 ## Research Inspiration
 
