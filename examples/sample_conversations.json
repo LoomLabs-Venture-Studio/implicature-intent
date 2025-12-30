@@ -1,0 +1,26 @@
+[
+    {
+        "id": "1",
+        "context": "Can you handle the Q3 report?",
+        "response": "Absolutely, happy to help!",
+        "expected_orientation": "YES"
+    },
+    {
+        "id": "2",
+        "context": "Are we free for lunch?",
+        "response": "I'd love to, but I have a meeting.",
+        "expected_orientation": "NO"
+    },
+    {
+        "id": "3",
+        "context": "Is the bug fixed?",
+        "response": "Maybe, I'm still testing.",
+        "expected_orientation": "NON_COMMITTAL"
+    },
+    {
+        "id": "4",
+        "context": "Do you agree with the new policy?",
+        "response": "It's a stupid rule, but I'll follow it.",
+        "expected_orientation": "YES"
+    }
+]
