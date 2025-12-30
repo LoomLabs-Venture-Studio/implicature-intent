@@ -148,4 +148,10 @@ MIT
 
 ---
 
+
 Built by [Loom Labs](https://loomlabs.com)
+
+## Research Inspiration
+
+This library is inspired by the research paper [Disentangling Intent from Tone in Conversational Agents](https://www.tandfonline.com/doi/full/10.1080/08839514.2025.2565173).
+
